@@ -1,0 +1,7 @@
+{
+  "QC-1001": {"customer": "Ayesha Khan", "item": "Bluetooth headphones", "total": 3200, "status": "delivered", "delivered_on": "2026-12-10"},
+  "QC-1002": {"customer": "Bilal Ahmed", "item": "Air fryer", "total": 18500, "status": "delivered", "delivered_on": "2026-12-15"},
+  "QC-1003": {"customer": "Sana Malik", "item": "Phone case", "total": 2500, "status": "delivered", "delivered_on": "2026-10-01"},
+  "QC-1004": {"customer": "Usman Tariq", "item": "Smart watch", "total": 9000, "status": "shipped", "delivered_on": null},
+  "QC-1005": {"customer": "Hira Javed", "item": "Office chair", "total": 26000, "status": "delivered", "delivered_on": "2026-12-18"}
+}

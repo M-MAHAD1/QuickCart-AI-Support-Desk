@@ -1,0 +1,2 @@
+ticket,status,category,refund,paid,attempts,llm_calls,human_actions
+T3,sent,refund,paid,18500.0,1,3,"refund_approval:approve, final:approve"
